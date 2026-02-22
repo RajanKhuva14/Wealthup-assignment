@@ -1,8 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import Image from 'next/image'
-
+import Image from "next/image";
 
 const AMOUNT_OPTIONS = ["₹500", "₹1,000", "₹5,000", "₹6,000"] as const;
 
@@ -20,7 +19,6 @@ export const UserRoadmap = () => {
         fontFamily: "var(--font-urbanist), 'Urbanist', sans-serif",
       }}
     >
-      {/* Frame 108 - Title */}
       <h2
         className="font-normal text-2xl leading-[29px] text-[#294F7C]"
         style={{ fontFamily: "var(--font-urbanist), 'Urbanist', sans-serif" }}
@@ -28,9 +26,7 @@ export const UserRoadmap = () => {
         Your personalized roadmap to 70+ WealthUp score
       </h2>
 
-      {/* Frame 111 - Step cards */}
       <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-5 w-full">
-        {/* Step 1: Critical - Active */}
         <div
           className="flex flex-col items-start p-4 gap-5 w-[405px] min-h-[397px] rounded-[20px] flex-none"
           style={{
@@ -68,7 +64,6 @@ export const UserRoadmap = () => {
               </p>
             </div>
 
-            {/* I can commit to saving */}
             <div className="flex flex-row justify-center items-end gap-2">
               <span
                 className="font-semibold text-sm leading-[17px] text-center"
@@ -95,7 +90,6 @@ export const UserRoadmap = () => {
               </span>
             </div>
 
-            {/* Amount buttons */}
             <div className="flex flex-row items-start gap-2 flex-wrap">
               {AMOUNT_OPTIONS.map((amount) => (
                 <button
@@ -153,7 +147,6 @@ export const UserRoadmap = () => {
             </div>
           </div>
 
-          {/* Recommended Funds */}
           <div className="flex flex-col gap-3 w-full">
             <span
               className="font-semibold text-sm leading-[17px] text-center"
@@ -166,10 +159,12 @@ export const UserRoadmap = () => {
                 className="flex flex-row items-start p-2 gap-2.5 flex-1 rounded border min-h-[46px]"
                 style={{ borderColor: "#D9D9D9" }}
               >
-              
-                  <Image src="/assets/hdfc.svg"    width={34}
-      height={24}
-      alt="Picture of hdfc bank" />   
+                <Image
+                  src="/assets/hdfc.svg"
+                  width={34}
+                  height={24}
+                  alt="Picture of hdfc bank"
+                />
                 <div className="flex flex-col justify-center gap-1">
                   <span className="font-semibold text-xs leading-[14px] text-center text-[#363636]">
                     HDFC Mid-Cap Fund
@@ -189,9 +184,12 @@ export const UserRoadmap = () => {
                   border: "1px solid #294F7C",
                 }}
               >
-            <Image src="/assets/bandhan.svg"    width={34}
-      height={24}
-      alt="Picture of bandhan bank" />   
+                <Image
+                  src="/assets/bandhan.svg"
+                  width={34}
+                  height={24}
+                  alt="Picture of bandhan bank"
+                />
                 <div className="flex flex-col justify-center gap-1">
                   <span className="font-semibold text-xs leading-[14px] text-center text-[#363636]">
                     Bandhan Small Ca...
@@ -231,7 +229,6 @@ export const UserRoadmap = () => {
             </div>
           </div>
 
-          {/* CTA Button */}
           <div className="flex flex-col items-center gap-4 w-full">
             <button
               className="flex flex-row justify-center items-center gap-2.5 py-3 px-6 w-full rounded-[90px]"
@@ -287,7 +284,6 @@ export const UserRoadmap = () => {
           </div>
         </div>
 
-        {/* Step 2: Locked */}
         <RoadmapStepCard
           step={2}
           title="Optimize investments"
@@ -297,7 +293,6 @@ export const UserRoadmap = () => {
           locked
         />
 
-        {/* Step 3: Locked */}
         <RoadmapStepCard
           step={3}
           title="Maximize growth"

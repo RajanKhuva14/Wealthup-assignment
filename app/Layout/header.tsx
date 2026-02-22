@@ -1,7 +1,6 @@
 "use client";
 
-import Image from 'next/image'
-
+import Image from "next/image";
 
 export const Header = () => {
   return (
@@ -34,9 +33,12 @@ export const Header = () => {
             padding: "12px 20px 12px 16px",
           }}
         >
-          <Image src="/assets/Vector.svg"    width={20}
-      height={20}
-      alt="Picture of the author" />     
+          <Image
+            src="/assets/Vector.svg"
+            width={20}
+            height={20}
+            alt="Picture of the author"
+          />
           <span
             className="text-[#098309] font-normal leading-[22px]"
             style={{ fontSize: "18px" }}
